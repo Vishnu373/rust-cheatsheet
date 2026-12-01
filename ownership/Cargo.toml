@@ -1,0 +1,15 @@
+[package]
+name = "ownership"
+version = "0.1.0"
+edition = "2024"
+default-run = "ownership"
+
+[dependencies]
+
+[[bin]]
+name = "ownership"
+path = "src/main.rs"
+
+[[bin]]
+name = "ownership_example"
+path = "src/ownership_example.rs"

@@ -49,3 +49,5 @@ cargo build --release
 - [3. Functions - statements and expressions](functions)
 - [4. Conditional statements - if, else if and else](conditional_statements)
 - [5. Loops - loop, while and for](loops)
+- [6. Ownership - safety, move, heap and stack](ownership)
+    - [6.1. Ownership example](ownership/src/ownership_example.rs)
