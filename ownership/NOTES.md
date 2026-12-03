@@ -111,3 +111,16 @@ flowchart LR
 
     - Each layer of reference needs one more `*` to get to the value (e.g. `**b`).
         - Check out the Example 2 in [dereference_example.rs](src/dereference_example.rs)
+
+
+## Aliasing
+- Accessing same data through different variables.
+- Check out Example 1 from [aliasing_example.rs](src/aliasing_example.rs)
+- Why use alias?
+    - Use data without moving it or copying it
+    - Check out Example 2 from [aliasing_example.rs](src/aliasing_example.rs)
+
+- However, according to pointer safety principle: data should never be aliased and mutated at the same time.
+- Because mutating (e.g. `push`) can move the data to a new memory location, leaving the alias pointing at freed memory.
+- Rust catches this at **compile time** and refuses to compile.
+- Check out Example 3 from [aliasing_example.rs](src/aliasing_example.rs)

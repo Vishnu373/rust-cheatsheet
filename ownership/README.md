@@ -22,3 +22,8 @@ cargo run --bin reference_example
 ```bash
 cargo run --bin dereference_example
 ```
+
+## Run aliasing_example.rs
+```bash
+cargo run --bin aliasing_example
+```

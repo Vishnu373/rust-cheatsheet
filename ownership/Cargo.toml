@@ -21,3 +21,7 @@ path = "src/reference_example.rs"
 [[bin]]
 name = "dereference_example"
 path = "src/dereference_example.rs"
+
+[[bin]]
+name = "aliasing_example"
+path = "src/aliasing_example.rs"
