@@ -12,3 +12,13 @@ cargo run
 ```bash
 cargo run --bin ownership_example
 ```
+
+## Run reference_example.rs
+```bash
+cargo run --bin reference_example
+```
+
+## Run dereference_example.rs
+```bash
+cargo run --bin dereference_example
+```

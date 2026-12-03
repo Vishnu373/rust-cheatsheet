@@ -90,3 +90,24 @@ flowchart LR
         - But in reality it only happens **once**, for `b1_arr`.
         - Because the ownership will be **moved** to `b1_arr`.
         - So, now `b1_arr` **owns** the heap memory allocated.
+
+
+## Reference
+- Type of pointer => Non-owning pointer.
+    - A reference **borrows** the value without taking ownership, so the original variable stays usable.
+    - Pointer -> you give the address of the variable (where the variable is present in memory but not the actual value).
+- Useful scenario: Most of the time, you would want to access a defined variable more than once.
+- But using a variable whose ownership has already been moved causes an error. This is where references help.
+    - Check out the examples in [reference_example.rs](src/reference_example.rs)
+
+
+### Dereferencing
+- Reference is the address that points to a value.
+- While dereference is following that address to get that value.
+    - Use case: If you have a mutable variable assigned with some value, 
+        and you take a mutable reference (`&mut`) to it,
+        then by dereferencing you can change the original variable's value.
+        - Check out the Example 1 in [dereference_example.rs](src/dereference_example.rs)
+
+    - Each layer of reference needs one more `*` to get to the value (e.g. `**b`).
+        - Check out the Example 2 in [dereference_example.rs](src/dereference_example.rs)

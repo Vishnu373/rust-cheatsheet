@@ -51,3 +51,5 @@ cargo build --release
 - [5. Loops - loop, while and for](loops)
 - [6. Ownership - safety, move, heap and stack](ownership)
     - [6.1. Ownership example](ownership/src/ownership_example.rs)
+    - [6.2. Reference](ownership/src/reference_example.rs)
+    - [6.3. Dereference](ownership/src/dereference_example.rs)
