@@ -25,3 +25,11 @@ path = "src/dereference_example.rs"
 [[bin]]
 name = "aliasing_example"
 path = "src/aliasing_example.rs"
+
+[[bin]]
+name = "mutable_reference_example"
+path = "src/mutable_reference_example.rs"
+
+[[bin]]
+name = "data_must_outlive_references_example"
+path = "src/data_must_outlive_references_example.rs"

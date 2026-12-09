@@ -27,3 +27,13 @@ cargo run --bin dereference_example
 ```bash
 cargo run --bin aliasing_example
 ```
+
+## Run mutable_reference_example.rs
+```bash
+cargo run --bin mutable_reference_example
+```
+
+## Run data_must_outlive_references_example.rs
+```bash
+cargo run --bin data_must_outlive_references_example
+```

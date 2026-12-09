@@ -130,3 +130,9 @@ flowchart LR
 ## Mutable reference (unique reference)
 - Provide temporary access to data without moving it.
 - Check out Example from [mutable_reference_example.rs](src/mutable_reference_example.rs)
+
+## Pointer safety principle
+- Data must outlive all its references.
+- Meaning the data must stay in memory as long as anything is pointing to or borrowing it.
+- Otherwise, you get **dangling pointer** -> a reference to memory that has been already freed.
+- Check out examples from [data_must_outlive_references_example.rs](src/data_must_outlive_references_example.rs).
