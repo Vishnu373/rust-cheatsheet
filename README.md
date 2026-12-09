@@ -54,3 +54,4 @@ cargo build --release
     - [6.2. Reference](ownership/src/reference_example.rs)
     - [6.3. Dereference](ownership/src/dereference_example.rs)
     - [6.4. Aliasing - Need for aliasing, why aliasing and mutation together isn't allowed](ownership/src/aliasing_example.rs)
+    - [6.5. Mutable reference](ownership/src/mutable_reference_example.rs)

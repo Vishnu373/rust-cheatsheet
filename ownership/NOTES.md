@@ -124,3 +124,9 @@ flowchart LR
 - Because mutating (e.g. `push`) can move the data to a new memory location, leaving the alias pointing at freed memory.
 - Rust catches this at **compile time** and refuses to compile.
 - Check out Example 3 from [aliasing_example.rs](src/aliasing_example.rs)
+- The reference is called immutable or shared references.
+
+
+## Mutable reference (unique reference)
+- Provide temporary access to data without moving it.
+- Check out Example from [mutable_reference_example.rs](src/mutable_reference_example.rs)
