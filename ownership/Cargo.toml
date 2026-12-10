@@ -33,3 +33,7 @@ path = "src/mutable_reference_example.rs"
 [[bin]]
 name = "data_must_outlive_references_example"
 path = "src/data_must_outlive_references_example.rs"
+
+[[bin]]
+name = "fixing_ownership_errors_case1"
+path = "src/fixing_ownership_errors_case1.rs"

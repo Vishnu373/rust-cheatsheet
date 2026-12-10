@@ -136,3 +136,15 @@ flowchart LR
 - Meaning the data must stay in memory as long as anything is pointing to or borrowing it.
 - Otherwise, you get **dangling pointer** -> a reference to memory that has been already freed.
 - Check out examples from [data_must_outlive_references_example.rs](src/data_must_outlive_references_example.rs).
+
+## Common ownership errors and solutions
+### 1. Returning a reference to the stack
+```rust
+fn return_a_string() -> &String {
+    let s = String::from("Hello world");
+    &s
+}
+```
+- Issue -> `s` is freed when the function returns, so the returned reference would point to freed memory (dangling pointer).
+- Here, the function owns `s`, but only a reference to it is passed to the caller.
+- Check out the solutions in [fixing_ownership_errors_case1.rs](src/fixing_ownership_errors_case1.rs)
