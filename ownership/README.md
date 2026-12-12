@@ -42,3 +42,8 @@ cargo run --bin data_must_outlive_references_example
 ```bash
 cargo run --bin fixing_ownership_errors_case1
 ```
+
+## Run fixing_ownership_errors_case2.rs
+```bash
+cargo run --bin fixing_ownership_errors_case2
+```

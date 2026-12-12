@@ -104,7 +104,7 @@ flowchart LR
 ### Dereferencing
 - Reference is the address that points to a value.
 - While dereference is following that address to get that value.
-    - Use case: If you have a mutable variable assigned with some value, 
+    - Use case: If you have a mutable variable assigned with some value,
         and you take a mutable reference (`&mut`) to it,
         then by dereferencing you can change the original variable's value.
         - Check out the Example 1 in [dereference_example.rs](src/dereference_example.rs)
@@ -148,3 +148,16 @@ fn return_a_string() -> &String {
 - Issue -> `s` is freed when the function returns, so the returned reference would point to freed memory (dangling pointer).
 - Here, the function owns `s`, but only a reference to it is passed to the caller.
 - Check out the solutions in [fixing_ownership_errors_case1.rs](src/fixing_ownership_errors_case1.rs)
+
+### 2. Not enough permissions
+```rust
+fn stringify_name_with_title(name: &Vec<String>) -> String {
+    name.push(String::from("Esq."));
+    let full = name.join(" ");
+    full
+}
+```
+- Issue -> `name` is passed as an immutable (shared) reference, which only has read permission.
+- But `push()` requires write permission, since it adds a value to the existing vector.
+- Check out the solutions in [fixing_ownership_errors_case2.rs](src/fixing_ownership_errors_case2.rs)
+- Preferred fix (solution 4) -> keep the immutable reference, `join()` first, then `push_str(" Esq.")` onto the new string.

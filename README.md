@@ -56,3 +56,6 @@ cargo build --release
     - [6.4. Aliasing - Need for aliasing, why aliasing and mutation together isn't allowed](ownership/src/aliasing_example.rs)
     - [6.5. Mutable reference](ownership/src/mutable_reference_example.rs)
     - [6.6. Pointer safety principle - outlive references](ownership/src/data_must_outlive_references_example.rs)
+    - 6.7 Common ownership errors and fixes
+        - [6.7.1. Reference](ownership/src/fixing_ownership_errors_case1.rs)
+        - [6.7.2. Permission](ownership/src/fixing_ownership_errors_case2.rs)
