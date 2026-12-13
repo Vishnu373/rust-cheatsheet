@@ -41,3 +41,7 @@ path = "src/fixing_ownership_errors_case1.rs"
 [[bin]]
 name = "fixing_ownership_errors_case2"
 path = "src/fixing_ownership_errors_case2.rs"
+
+[[bin]]
+name = "fixing_ownership_errors_case3"
+path = "src/fixing_ownership_errors_case3.rs"

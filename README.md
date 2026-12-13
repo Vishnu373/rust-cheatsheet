@@ -59,3 +59,4 @@ cargo build --release
     - 6.7 Common ownership errors and fixes
         - [6.7.1. Reference](ownership/src/fixing_ownership_errors_case1.rs)
         - [6.7.2. Permission](ownership/src/fixing_ownership_errors_case2.rs)
+        = [6.7.3. Mutating and aliasing](ownership/src/fixing_ownership_errors_case3.rs)

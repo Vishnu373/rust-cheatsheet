@@ -161,3 +161,19 @@ fn stringify_name_with_title(name: &Vec<String>) -> String {
 - But `push()` requires write permission, since it adds a value to the existing vector.
 - Check out the solutions in [fixing_ownership_errors_case2.rs](src/fixing_ownership_errors_case2.rs)
 - Preferred fix (solution 4) -> keep the immutable reference, `join()` first, then `push_str(" Esq.")` onto the new string.
+
+### 3. Mutating and aliasing
+```rust
+fn add_big_strings(dst: &mut Vec<String>, src: &[String]) {
+    let largest: &String = dst.iter().max_by_key(|s| s.len()).unwrap();
+    for s in src {
+        if s.len() > largest.len() {
+            dst.push(s.clone());
+        }
+    }
+}
+```
+- Issue -> `largest` borrows `dst`, so `dst` loses write permission while `largest` is in use.
+- `push()` could move `dst` to a new heap location, leaving `largest` pointing at freed memory.
+- Preferred fix -> copy out only the length (`usize`), so nothing borrows `dst` while it's mutated.
+- Check out the solutions in [fixing_ownership_errors_case3.rs](src/fixing_ownership_errors_case3.rs)

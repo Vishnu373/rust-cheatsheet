@@ -47,3 +47,8 @@ cargo run --bin fixing_ownership_errors_case1
 ```bash
 cargo run --bin fixing_ownership_errors_case2
 ```
+
+## Run fixing_ownership_errors_case3.rs
+```bash
+cargo run --bin fixing_ownership_errors_case3
+```
