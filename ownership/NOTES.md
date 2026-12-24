@@ -44,7 +44,7 @@ flowchart LR
 
 ## Heap & pointers
 ### Heap
-- a region of memory where data can live **indefinitely**.
+- a region of memory (RAM) where data can live **indefinitely**.
 
 ### Pointers
 - is a value that describes a **location in memory**.
